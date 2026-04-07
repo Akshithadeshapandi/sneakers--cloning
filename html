@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        nav{
+            /* background-color:red; */
+            display:flex;
+            height:60px;
+            width:100%
+            
+            
+        }
+        hr{
+            color:black;
+            width:100%;
+            
+            
+        }
+        #s{
+            flex-basis:15%;
+            align-content:center;
+            justify-content:center;
+            margin-left:100px;
+            font-size:50px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            
+        }
+        #items{
+            flex-basis:35%;
+            display:flex;
+            align-items:center;
+            justify-content:space-evenly;
+            font-size:20px;
+
+        }
+        #circle{
+            flex-basis:25%;
+            
+            color:black;
+            
+        }
+        a{
+            color:black;
+            text-decoration:none;
+        }
+        i{
+            font-size: 40px;
+            color:black;
+            border-radius: 50%;
+            background-color:black;
+
+        }
+        #container{
+            display:flex;
+            height:800px;
+
+        }
+        .box1{
+            /* background-color:black; */
+            height:600px;
+            width:700px;
+        }
+        .box2{
+            /* background-color:blue; */
+            height:600px;
+            width:800px;
+            
+        }
+        img{
+            height:500px;
+            width:500px;
+             
+            border-radius: 20px;
+        }
+        h1{
+            font-size:25px;
+            margin-top:80px;
+        }
+        h2{
+            font-size:40px;
+            margin-right:300px;
+        }
+        h3{
+            font-size:17px;
+            margin-right:300px;
+        }
+        h4{
+            font-size:40px;
+        }
+        h5{
+            font-size:20px;
+            text-decoration-line:line-through;
+        }
+        #btn{
+            display:flex;
+        }
+        fieldset{
+            height:20px;
+            width:100px;
+            color:red;
+            display:flex;
+            justify-content: space-evenly;
+        }
+        button{
+            height:40px;
+            width:230px;
+            border-radius: 6px;
+            background-color: rgb(240, 96, 7);
+            font-size:15px;
+
+
+        }
+        #container1{
+            display:flex;
+            /* height:200px; */
+            /* width:400px; */
+            /* background-color:black; */
+            margin-left:40px; 
+            margin-top:0px;
+
+        }
+        .box{
+            margin-top:0px;
+            margin-left:5px;
+
+        }
+
+
+    </style>
+</head>
+<body>
+    <nav>
+        <div id="s">
+            <a href="">Sneakers</a>
+
+        </div>
+        <div id="items">
+            <a href="">Collections</a>
+            <a href="">Women</a>
+            <a href="">Men</a>
+            <a href="">About</a>
+            <a href="">Contact</a>
+
+        </div>
+        <div id="circle">
+            <i class="fa-solid fa-cart-arrow-down" style="color:black;"></i>
+            
+        </div>
+        
+    </nav>
+    <hr>
+    <div id="container">
+        <div class="box1">
+            <img src="https://images.pexels.com/photos/35799194/pexels-photo-35799194/free-photo-of-stylish-white-and-blue-sneakers-on-display.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"style="margin:50px" alt="">
+            <div id="container1">
+                <div class="box">
+                    <img src="https://images.pexels.com/photos/847371/pexels-photo-847371.jpeg" style="height: 120px;width: 120px" alt="">
+                </div>
+                <div class="box">
+                    <img src="https://images.pexels.com/photos/21419626/pexels-photo-21419626.jpeg"style="height: 120px;width: 120px"  alt="">
+                </div>
+                <div class="box">
+                    <img src="https://images.pexels.com/photos/27503500/pexels-photo-27503500.png"style="height: 120px;width: 120px" alt="">
+                </div>
+                <div class="box">
+                    <img src="https://images.pexels.com/photos/32574007/pexels-photo-32574007.jpeg"style="height: 120px;width: 120px" alt="">
+                </div>
+            </div>
+            
+        </div>
+        
+        <div class="box2">
+            <h1>SNEAKER COMPANY</h1>
+            <h2>Fall Limited Edition Sneakers</h2>
+            <h3>These low-profit sneakers are your perfect casual wear comparision.Featuring a durable rubber outer sole.they'll withstand everything the weather can offer.</h3>
+            <h4>$125.00</h4>
+            <h5>$250.00</h5>
+            <div id="btn">
+                <fieldset>-   0   +</fieldset>
+            <button>Add to cart</button>
+            </div>
+            
+        </div>
+    </div>
+
+</body>
+</html>
